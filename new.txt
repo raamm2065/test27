@@ -1,0 +1,4 @@
+ "AadClientId": "18825ff8-0aca-4faa-9f41-5cb122206eec",
+  "AadSecret": "tHo8Q~3~8OAQJ.Wn4NV1lyQhfJoFd_VjUX.JEdAq",
+  "AadTenantDomain": "henkelgroup.onmicrosoft.com",
+  "AadTenantId": "e8701075-0d9e-4ea1-991d-5a0d110a5d29",
